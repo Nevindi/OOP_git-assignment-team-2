@@ -19,3 +19,7 @@ public class App {
 
     }
 }
+
+class Car{
+
+}

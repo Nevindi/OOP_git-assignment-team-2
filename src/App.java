@@ -22,4 +22,8 @@ public class App {
 
 class Car{
 
+   public String brand, model;
+   public int amountOfFuel;
+
 }
+

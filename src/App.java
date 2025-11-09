@@ -36,7 +36,7 @@ class Car{
     System.out.println("Car is accelerating");
     }
 }
-// print data method defined here.(method 03 by Damith)
+// print data method (method 03by damith)
  public void printData(){
 
         System.out.println("Brand: " + brand);

@@ -25,15 +25,15 @@ class Car{
    public String brand, model;
    public int amountOfFuel;
 
-   // here i defined the method breake.(method 01 by Damith)
-    public void brake(){
-    System.out.println("Car is braking");
+   // here i defined the method breake.(method 01 by damith)
+       public void brake(){
+    System.out.println("Car is Braking");
 }
 //in here i define  accelerate method.(method 02 By Damith)
     public void accelerate(){
     if(amountOfFuel > 0){
         amountOfFuel = amountOfFuel - 1;
-    System.out.println("Car is accelerating");
+    System.out.println("Car is Accelerating");
     }
 }
 // print data method defined here.(method 03 by Damith)

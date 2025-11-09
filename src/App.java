@@ -25,5 +25,41 @@ class Car{
    public String brand, model;
    public int amountOfFuel;
 
+   // here i defined the method breake.(method 01 by Damith)
+    public void brake(){
+    System.out.println("Car is braking");
 }
+//in here i define  accelerate method.(method 02 By Damith)
+    public void accelerate(){
+    if(amountOfFuel > 0){
+        amountOfFuel = amountOfFuel - 1;
+    System.out.println("Car is accelerating");
+    }
+}
+// print data method defined here.(method 03 by Damith)
+ public void  printData(){
+
+        System.out.println("Brand: " + brand);
+        System.out.println("Model: " + model);
+        System.out.println("Fuel: " + amountOfFuel);
+    }
+    
+    public static void main(String[] args) throws Exception {
+        // in here i called the method breake
+    Car myCar = new Car(); 
+    myCar.brand = "Kia";
+    myCar.model = "Rio";
+    myCar.amountOfFuel = 2;
+           
+    
+        myCar.printData();     // Call printData method
+        myCar.brake();         // Call brake method
+        myCar.accelerate();    // Call accelerate method
+        
+    }
+    
+  
+}
+
+
 

@@ -37,7 +37,7 @@ class Car{
     }
 }
 // print data method defined here.(method 03 by Damith)
- public void printData(){
+ public void printData(){1
 
         System.out.println("Brand: " + brand);
         System.out.println("Model: " + model);

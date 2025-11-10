@@ -19,10 +19,9 @@ public class App {
 
     }
 }
-
+//create class car app 
 class Car{
-
-   public String brand, model;
+//Define attributes: brand, model, amountOfFuel (int).   public String brand, model;
    public int amountOfFuel;
 
    // here i defined the method breake.(method 01 by Damith)
@@ -63,6 +62,7 @@ class Car{
     
   
 }
+
 
 
 

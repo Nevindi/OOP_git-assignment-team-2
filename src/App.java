@@ -44,8 +44,6 @@ class Car{
     }
     
     public static void main(String[] args) throws Exception {
-        // in here i called the method breake
-
 
     // here I create a new car object and set its properties
     Car myCar = new Car(); 
@@ -62,6 +60,7 @@ class Car{
     
   
 }
+
 
 
 
